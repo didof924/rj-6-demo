@@ -1,0 +1,9 @@
+{
+  "name": "riazul-jannat-hostel-06",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Riazul Jannat-06 Chhatrabash institution website",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
